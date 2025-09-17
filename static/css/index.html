@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Produtos</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Gerenciador de Produtos</h1>
+        <p>Sistema de CRUD para controle de estoque.</p>
+        <p>Para adicionar um produto ao estoque não é preciso colocar um ID.</p>
+
+        <form id="crudForm">
+            <div class="form-group">
+                <label for="produtoId">ID do Produto:</label>
+                <input type="text" id="produtoId" name="produtoId" placeholder="ID para consulta, atualização ou exclusão">
+            </div>
+
+            <div class="form-group">
+                <label for="produtoNome">Nome do Produto:</label>
+                <input type="text" id="produtoNome" name="produtoNome" placeholder="Ex: Teclado Mecânico">
+            </div>
+
+            <div class="form-group">
+                <label for="produtoPreco">Preço:</label>
+                <input type="text" id="produtoPreco" name="produtoPreco" placeholder="Ex: 300.50">
+            </div>
+
+            <div class="form-group">
+                <label for="produtoCategoria">Categoria:</label>
+                <input type="text" id="produtoCategoria" name="produtoCategoria" placeholder="Ex: Periféricos">
+            </div>
+
+            <div class="form-actions">
+                <button type="button" id="readBtn">Consultar Todos</button>
+                <button type="button" id="readOneBtn">Consultar um</button>
+                <button type="button" id="createUpdateBtn">Adicionar / Atualizar</button>
+                <button type="button" id="deleteBtn">Deletar</button>
+            </div>
+        </form>
+
+        <div id="responseContainer">
+            <h2>Resposta da API</h2>
+            <pre id="apiResponse"></pre>
+        </div>
+    </main>
+<script src="/static/js/main.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,112 @@
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --background-color: #f8f9fa;
+    --card-background-color: #ffffff;
+    --text-color: #343a40;
+    --border-color: #dee2e6;
+    --spacing-unit: 1rem;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    padding: 2rem;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--card-background-color);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: var(--spacing-unit);
+}
+
+p {
+    text-align: center;
+    margin-bottom: var(--spacing-unit) * 1.5;
+    color: var(--secondary-color);
+}
+
+.form-group {
+    margin-bottom: var(--spacing-unit);
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--spacing-unit);
+    margin-top: var(--spacing-unit) * 1.5;
+    margin-bottom: var(--spacing-unit);
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    flex-grow: 1;
+}
+
+#readBtn { background-color: var(--primary-color); color: white; }
+#readOneBtn { background-color: var(--secondary-color); color: white; }
+#createUpdateBtn { background-color: var(--success-color); color: white; }
+#deleteBtn { background-color: var(--danger-color); color: white; }
+
+button:hover {
+    filter: brightness(0.9);
+}
+
+#responseContainer {
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #e9ecef;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+}
+
+#apiResponse {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9rem;
+    color: #000;
+}
